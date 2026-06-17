@@ -1,0 +1,78 @@
+\xpg@aux {}{hebrew}
+\contentsline {section}{\numberline {1}פרק 1: מבוא ורקע תיאורטי לניתוח תיווך}{3}{}%
+\contentsline {subsection}{\numberline {1.1}1.1 -- הגדרת משתני המחקר והקשרם המושגי במערכת ארגונית}{3}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {1.2}1.2 -- סקירת מודלים היסטוריים וגישות תיאורטיות קלאסיות}{4}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {1.3}1.3 -- חקר משתנים מתווכים בספרות הניהול והערכת השפעתם}{5}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {1.4}1.4 -- פיתוח השערות מחקר מתודולוגיות מבוססות ספרות}{6}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {1.5}1.5 -- בידוד השפעות חיצוניות ומערכי בקרה מחקריים}{7}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {1.6}1.6 -- סיכום תיאורטי ואינטגרציה של מבנה המבוא לניהול}{8}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {section}{\numberline {2}פרק 2: מנגנוני פעולה וחלחול הטכנולוגיה בארגון}{9}{}%
+\contentsline {subsection}{\numberline {2.1}2.1 -- חלחול טכנולוגי ומיפוי נתיבי ערך במבנה החברה}{9}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {2.2}2.2 -- שינוי תהליכים ארגוניים מבוססי מערכות מידע חכמות}{10}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {2.3}2.3 -- מנגנוני הטמעה קוגניטיביים ודינמיקת למידת משתמשים}{11}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {2.4}2.4 -- ניתוח מקרי בוחן של חלחול טכנולוגי והשפעת הביניים}{12}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {2.5}2.5 -- אפיון התנגדויות מבניות בשלבי האימוץ המוסדיים}{13}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {2.6}2.6 -- סיכום מנגנוני הפעולה התהליכיים ברמת השטח}{14}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {section}{\numberline {3}פרק 3: ניתוח סטטיסטי, משוואות מבניות ותיווך מותנה}{16}{}%
+\contentsline {subsection}{\numberline {3.1}3.1 -- משוואות מבניות (SEM) וניתוח סטטיסטי של נתיבים}{17}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {3.2}3.2 -- בחינת תיווך מותנה (Conditional Mediation) ואומדנים}{18}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {3.3}3.3 -- אלגוריתמים להערכת אפקטים עקיפים ומבחני מובהקות}{19}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {3.4}3.4 -- בחינת רגישות של מקדמי המודל ומדדי התאמה מבניים}{20}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {3.5}3.5 -- חישוב רווחי סמך בשיטות סימולציה לא-פרמטריות}{20}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {3.6}3.6 -- סיכום הממצאים הכמותיים ומדדי הטיב המבניים במערכת}{21}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {section}{\numberline {4}פרק 4: משמעות ניהולית, יישום ארגוני והמלצות}{23}{}%
+\contentsline {subsection}{\numberline {4.1}4.1 -- יישומי מנהלים ושכפול נתיבי ערך ותהליכי הצלחה}{23}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {4.2}4.2 -- קבלת החלטות אסטרטגית מבוססת נתוני תיווך כמותיים}{24}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {4.3}4.3 -- אסטרטגיה ניהולית להרחבת ההטמעה הטכנולוגית בחברה}{25}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {4.4}4.4 -- סיכום המלצות יישומיות לדרג הניהולי ומסקנות סופיות}{26}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {4.5}4.5 -- הקצאת משאבים תשתיתיים מבוססת מדדי ביצוע מרכזיים}{27}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {subsection}{\numberline {4.6}4.6 -- מפת דרכים אסטרטגית לטרנספורמציה דיגיטלית יציבה}{28}{}%
+\xpg@aux {}{english}
+\xpg@aux {}{hebrew}
+\contentsline {section}{\numberline {5}פרק 5: דיון מסכם, מגבלות המחקר וכיוונים עתידיים}{29}{}%

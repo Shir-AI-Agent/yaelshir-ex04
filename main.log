@@ -1,0 +1,1370 @@
+This is LuaHBTeX, Version 1.24.0 (MiKTeX 25.12) (format=lualatex 2026.6.16)  17 JUN 2026 16:21
+ restricted system commands enabled.
+**main.tex
+(./main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+Lua module: luaotfload 2024-12-03 v3.29 Lua based OpenType font support
+Lua module: lualibs 2023-07-13 v2.76 ConTeXt Lua standard libraries.
+Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended 
+collection.
+luaotfload | conf : Root cache directory is "C:/Users/Shsha/AppData/Local/MiKTeX
+/luatex-cache/generic/names".
+luaotfload | init : Loading fontloader "fontloader-2023-12-28.lua" from kpse-res
+olved path "C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/luatex/luaotfload/
+fontloader-2023-12-28.lua".
+Lua-only attribute luaotfload@noligature = 1
+luaotfload | init : Context OpenType loader version 3.134
+Inserting `luaotfload.node_processor' in `pre_linebreak_filter'.
+Inserting `luaotfload.node_processor' in `hpack_filter'.
+Inserting `luaotfload.glyph_stream' in `glyph_stream_provider'.
+Inserting `luaotfload.define_font' in `define_font'.
+Lua-only attribute luaotfload_color_attribute = 2
+luaotfload | conf : Root cache directory is "C:/Users/Shsha/AppData/Local/MiKTeX
+/luatex-cache/generic/names".
+Inserting `luaotfload.harf.strip_prefix' in `find_opentype_file'.
+Inserting `luaotfload.harf.strip_prefix' in `find_truetype_file'.
+Removing  `luaotfload.glyph_stream' from `glyph_stream_provider'.
+Inserting `luaotfload.harf.glyphstream' in `glyph_stream_provider'.
+Inserting `luaotfload.harf.finalize_vlist' in `post_linebreak_filter'.
+Inserting `luaotfload.harf.finalize_hlist' in `hpack_filter'.
+Inserting `luaotfload.cleanup_files' in `wrapup_run'.
+Inserting `luaotfload.harf.finalize_unicode' in `finish_pdffile'.
+Inserting `luaotfload.glyphinfo' in `glyph_info'.
+Lua-only attribute luaotfload.letterspace_done = 3
+Inserting `luaotfload.aux.set_sscale_dimens' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_font_index' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.patch_cambria_domh' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.fixup_fontdata' in `luaotfload.patch_font_unsafe'.
+Inserting `luaotfload.aux.set_capheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_xheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.rewrite_fontname' in `luaotfload.patch_font'.
+Inserting `tracingstacklevels' in `input_level_string'. (./hebrew-academic-temp
+late.cls
+Document Class: hebrew-academic-template 2026/06/17 Custom Bilingual Academic C
+lass
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/base/size12.clo
+File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+luaotfload | db : Font names database loaded from C:/Users/Shsha/AppData/Local/M
+iKTeX/luatex-cache/generic/names/luaotfload-names.luc.gz)
+\c@part=\count273
+\c@section=\count274
+\c@subsection=\count275
+\c@subsubsection=\count276
+\c@paragraph=\count277
+\c@subparagraph=\count278
+\c@figure=\count279
+\c@table=\count280
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen147
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/polyglossia/polyglossi
+a.sty
+Package: polyglossia 2026/04/18 v2.10 Modern multilingual typesetting with XeLa
+TeX and LuaLaTeX
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count281
+) (C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/fontspec/fontspec.st
+y
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/l3packages/xparse/xpar
+se.sty
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/l3kernel/expl3.sty
+Package: expl3 2025-12-24 L3 programming layer (loader) 
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/l3backend/l3backend-lu
+atex.def
+File: l3backend-luatex.def 2025-10-09 L3 backend support: PDF output (LuaTeX)
+\l__color_backend_stack_int=\count282
+Inserting `l3color' in `luaotfload.parse_color'.))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+Lua module: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/fontspec/fontspec-luat
+ex.sty
+Package: fontspec-luatex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaT
+eX
+\l__fontspec_script_int=\count283
+\l__fontspec_language_int=\count284
+\l__fontspec_strnum_int=\count285
+\l__fontspec_tmp_int=\count286
+\l__fontspec_tmpa_int=\count287
+\l__fontspec_tmpb_int=\count288
+\l__fontspec_tmpc_int=\count289
+\l__fontspec_em_int=\count290
+\l__fontspec_emdef_int=\count291
+\l__fontspec_strong_int=\count292
+\l__fontspec_strongdef_int=\count293
+\l__fontspec_tmpa_dim=\dimen148
+\l__fontspec_tmpb_dim=\dimen149
+\l__fontspec_tmpc_dim=\dimen150
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/fontspec/fontspec.cfg))
+) (C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+Lua module: polyglossia 2013/05/11 v1.3 Polyglossia
+\l_xpg_alias_keyvals_int=\count294
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/polyglossia/gloss-late
+x.ldf
+File: gloss-latex.ldf polyglossia: module for default language
+)
+
+Package polyglossia Info: Setting LuaTeX font renderer to Harfbuzz
+
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/polyglossia/gloss-hebr
+ew.ldf
+File: gloss-hebrew.ldf polyglossia: module for Hebrew
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/lualatex/luabidi/luabidi.sty
+Package: luabidi 2026/06/01 v1.1 Bidirectional typesetting in LuaTeX
+\everyvbox=\toks17
+\luabidi@cctab=\catcodetable14
+\footnoterulewidth=\skip51
+Lua function luabidi@auto@fnr = 31
+Inserting `luabidi.pre_output' in `pre_output_filter'.
+Inserting `luabidi.post_output' in `buildpage_filter'.
+Inserting `luabidi.remove_spurious_enddir' in `pre_linebreak_filter'.
+Inserting `luabidi.ensure_math_dir' in `post_mlist_to_hlist_filter'.)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/polyglossia/hebrewcal.
+sty
+Package: hebrewcal 2022/07/18 v2.8 Hebrew calendar for polyglossia (adapted fro
+m hebcal.sty in Babel)
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/polyglossia/cal-util.d
+ef
+\c@tmpA=\count295
+\c@tmpB=\count296
+\c@tmpC=\count297
+\c@tmpD=\count298
+\c@tmpE=\count299
+\c@tmpF=\count300
+)
+\hebrewday=\count301
+\hebrewmonth=\count302
+\hebrewyear=\count303
+\@common=\count304
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/polyglossia/babel-hebr
+ewalph.def
+File: babel-hebrewalph.def 2023/06/01 Expandable definitions for Hebrew numeral
+s
+))
+
+Package polyglossia Info: Default language is hebrew
+
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/polyglossia/gloss-engl
+ish.ldf
+File: gloss-english.ldf polyglossia: module for English
+)
+luaotfload | cache : Lookup cache loaded from C:/Users/Shsha/AppData/Local/MiKTe
+X/luatex-cache/generic/names/luaotfload-lookup-cache.luc.
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "David/BI" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "David/I" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'David(0)' created for font 'David' with
+(fontspec)             options [Renderer=Harfbuzz,Script=Hebrew].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"name:David:mode=harf;script=hebr;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"name:David/B:mode=harf;script=hebr;language=dflt;"
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'CourierNew(0)' created for font 'Courier
+(fontspec)             New' with options [Renderer=Harfbuzz,Script=Hebrew].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"name:Courier
+(fontspec)             New:mode=harf;script=hebr;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"name:Courier
+(fontspec)             New/B:mode=harf;script=hebr;language=dflt;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->"name:Courier
+(fontspec)             New/I:mode=harf;script=hebr;language=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"name:Courier
+(fontspec)             New/BI:mode=harf;script=hebr;language=dflt;"
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Arial(0)' created for font 'Arial' with
+(fontspec)             options [Renderer=Harfbuzz].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"name:Arial:mode=harf;script=latn;language=dflt;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->"name:Arial:mode=harf;script=latn;language=dflt;+smcp
+;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"name:Arial/B:mode=harf;script=latn;language=dflt;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"name:Arial/B:mode=harf;script=latn;language=dflt;+sm
+cp;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"name:Arial/I:mode=harf;script=latn;language=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"name:Arial/BI:mode=harf;script=latn;language=dflt;"
+
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks18
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/graphics-cfg/graphics.
+cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: luatex.def on input line 106.
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/graphics-def/luatex.de
+f
+File: luatex.def 2025/09/29 v1.2f Graphics/color driver for luatex
+))
+\Gin@req@height=\dimen151
+\Gin@req@width=\dimen152
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+) (C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip52
+
+For additional information on amsmath, use the `?' option.
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/amsmath/amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks19
+\ex@=\dimen153
+))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen154
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count305
+LaTeX Info: Redefining \frac on input line 235.
+\uproot@=\count306
+\leftroot@=\count307
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count308
+\DOTSCASE@=\count309
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen155
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count310
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count311
+\dotsspace@=\muskip17
+\c@parentequation=\count312
+\dspbrk@lvl=\count313
+\tag@help=\toks20
+\row@=\count314
+\column@=\count315
+\maxfields@=\count316
+\andhelp@=\toks21
+\eqnshift@=\dimen156
+\alignsep@=\dimen157
+\tagshift@=\dimen158
+\tagwidth@=\dimen159
+\totwidth@=\dimen160
+\lineht@=\dimen161
+\@envbody=\toks22
+\multlinegap=\skip53
+\multlinetaggap=\skip54
+\mathdisplay@stack=\toks23
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/tcolorbox/tcolorbox.st
+y
+Package: tcolorbox 2025/11/28 version 6.9.0 text color boxes
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/pgf/frontendlayer/tikz
+.sty
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/pgf/basiclayer/pgf.sty
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/pgf/utilities/pgfrcs.s
+ty
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/utilities/pgfuti
+l-common.tex
+\pgfutil@everybye=\toks24
+\pgfutil@tempdima=\dimen162
+\pgfutil@tempdimb=\dimen163
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/utilities/pgfuti
+l-latex.def
+\pgfutil@abb=\box55
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/utilities/pgfrcs
+.code.tex
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/pgf.revision.tex
+)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/pgf/basiclayer/pgfcore
+.sty
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/pgf/systemlayer/pgfsys
+.sty
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/systemlayer/pgfs
+ys.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/utilities/pgfkey
+s.code.tex
+\pgfkeys@pathtoks=\toks25
+\pgfkeys@temptoks=\toks26
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/utilities/pgfkey
+slibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks27
+))
+\pgf@x=\dimen164
+\pgf@y=\dimen165
+\pgf@xa=\dimen166
+\pgf@ya=\dimen167
+\pgf@xb=\dimen168
+\pgf@yb=\dimen169
+\pgf@xc=\dimen170
+\pgf@yc=\dimen171
+\pgf@xd=\dimen172
+\pgf@yd=\dimen173
+\w@pgf@writea=\write3
+\r@pgf@reada=\read2
+\c@pgf@counta=\count317
+\c@pgf@countb=\count318
+\c@pgf@countc=\count319
+\c@pgf@countd=\count320
+\t@pgf@toka=\toks28
+\t@pgf@tokb=\toks29
+\t@pgf@tokc=\toks30
+\pgf@sys@id@count=\count321
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/systemlayer/pgf.
+cfg
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-luatex.def
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/systemlayer/pgfs
+ys-luatex.def
+File: pgfsys-luatex.def 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/systemlayer/pgfs
+ys-common-pdf.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/systemlayer/pgfs
+yssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count322
+\pgfsyssoftpath@bigbuffer@items=\count323
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/systemlayer/pgfs
+ysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: luatex.def on input line 274.
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/graphics/mathcolor.ltx
+)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+re.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmath.cod
+e.tex
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathutil
+.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathpars
+er.code.tex
+\pgfmath@dimen=\dimen174
+\pgfmath@count=\count324
+\pgfmath@box=\box56
+\pgfmath@toks=\toks31
+\pgfmath@stack@operand=\toks32
+\pgfmath@stack@operation=\toks33
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathfunc
+tions.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathfunc
+tions.basic.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathfunc
+tions.trigonometric.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathfunc
+tions.random.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathfunc
+tions.comparison.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathfunc
+tions.base.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathfunc
+tions.round.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathfunc
+tions.misc.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathfunc
+tions.integerarithmetics.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathcalc
+.code.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmathfloa
+t.code.tex
+\c@pgfmathroundto@lastzeros=\count325
+))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfint.code
+.tex)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+repoints.code.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen175
+\pgf@picmaxx=\dimen176
+\pgf@picminy=\dimen177
+\pgf@picmaxy=\dimen178
+\pgf@pathminx=\dimen179
+\pgf@pathmaxx=\dimen180
+\pgf@pathminy=\dimen181
+\pgf@pathmaxy=\dimen182
+\pgf@xx=\dimen183
+\pgf@xy=\dimen184
+\pgf@yx=\dimen185
+\pgf@yy=\dimen186
+\pgf@zx=\dimen187
+\pgf@zy=\dimen188
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+repathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen189
+\pgf@path@lasty=\dimen190
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+repathusage.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen191
+\pgf@shorten@start@additional=\dimen192
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+rescopes.code.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box57
+\pgf@hbox=\box58
+\pgf@layerbox@main=\box59
+\pgf@picture@serial@count=\count326
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+regraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen193
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+retransformations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen194
+\pgf@pt@y=\dimen195
+\pgf@pt@temp=\dimen196
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+requick.code.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+reobjects.code.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+repathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+rearrows.code.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen197
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+reshade.code.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen198
+\pgf@sys@shading@range@num=\count327
+\pgf@shadingcount=\count328
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+reimage.code.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+reexternal.code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box60
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+relayers.code.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+retransparency.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+repatterns.code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/basiclayer/pgfco
+rerdf.code.tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/modules/pgfmodul
+eshapes.code.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box61
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/modules/pgfmodul
+eplot.code.tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/pgf/compatibility/pgfc
+omp-version-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen199
+\pgf@nodesepend=\dimen256
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/pgf/compatibility/pgfc
+omp-version-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/pgf/utilities/pgffor.s
+ty
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/pgf/utilities/pgfkeys.
+sty
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/utilities/pgfkey
+s.code.tex))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/pgf/math/pgfmath.sty
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/math/pgfmath.cod
+e.tex))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/utilities/pgffor
+.code.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen257
+\pgffor@skip=\dimen258
+\pgffor@stack=\toks34
+\pgffor@toks=\toks35
+))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/frontendlayer/ti
+kz/tikz.code.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/libraries/pgflib
+raryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count329
+\pgfplotmarksize=\dimen259
+)
+\tikz@lastx=\dimen260
+\tikz@lasty=\dimen261
+\tikz@lastxsaved=\dimen262
+\tikz@lastysaved=\dimen263
+\tikz@lastmovetox=\dimen264
+\tikz@lastmovetoy=\dimen265
+\tikzleveldistance=\dimen266
+\tikzsiblingdistance=\dimen267
+\tikz@figbox=\box62
+\tikz@figbox@bg=\box63
+\tikz@tempbox=\box64
+\tikz@tempbox@bg=\box65
+\tikztreelevel=\count330
+\tikznumberofchildren=\count331
+\tikznumberofcurrentchild=\count332
+\tikz@fig@count=\count333
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/modules/pgfmodul
+ematrix.code.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count334
+\pgfmatrixcurrentcolumn=\count335
+\pgf@matrix@numberofcolumns=\count336
+)
+\tikz@expandcount=\count337
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/generic/pgf/frontendlayer/ti
+kz/libraries/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/tools/verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks36
+\verbatim@line=\toks37
+\verbatim@in@stream=\read3
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/environ/environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/trimspaces/trimspaces.
+sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+\tcb@titlebox=\box66
+\tcb@upperbox=\box67
+\tcb@lowerbox=\box68
+\tcb@phantombox=\box69
+\c@tcbbreakpart=\count338
+\c@tcblayer=\count339
+\c@tcolorbox@number=\count340
+\l__tcobox_tmpa_box=\box70
+\l__tcobox_tmpa_dim=\dimen268
+\tcb@temp=\box71
+\tcb@temp=\box72
+\tcb@temp=\box73
+\tcb@temp=\box74
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/tcolorbox/tcblistings.
+code.tex
+Library (tcolorbox): 'tcblistings.code.tex' version '6.9.0'
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/listings/listings.sty
+\lst@mode=\count341
+\lst@gtempboxa=\box75
+\lst@token=\toks38
+\lst@length=\count342
+\lst@currlwidth=\dimen269
+\lst@column=\count343
+\lst@pos=\count344
+\lst@lostspace=\dimen270
+\lst@width=\dimen271
+\lst@newlines=\count345
+\lst@lineno=\count346
+\lst@maxwidth=\dimen272
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+) (C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count347
+\lst@skipnumbers=\count348
+\lst@framebox=\box76
+) (C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/listings/listings.cf
+g
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/tcolorbox/tcblistingsc
+ore.code.tex
+Library (tcolorbox): 'tcblistingscore.code.tex' version '6.9.0'
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/tcolorbox/tcbprocessin
+g.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.9.0'
+)
+\c@tcblisting=\count349
+))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/tcolorbox/tcbskins.cod
+e.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.9.0'
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/tikzfill/tikzfill.imag
+e.sty
+Package: tikzfill.image 2026/04/23 v1.2.0 Image filling library for TikZ
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/tikzfill/tikzlibraryfi
+ll.image.code.tex
+File: tikzlibraryfill.image.code.tex 2026/04/23 v1.2.0 Image filling library
+\l__tikzfill_tmpa_dim=\dimen273
+\l__tikzfill_tmpb_dim=\dimen274
+\l__tikzfill_img_box=\box77
+))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/tcolorbox/tcbskinsjigs
+aw.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.9.0'
+)))
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/luatex/unibidi-lua/unibidi-l
+ua.sty
+Package: unibidi-lua 2026-05-19 v1.0 Unicode Bidi Algorithm for LuaLaTeX
+Lua function unibidilua = 33
+Inserting `unibidi-lua' in `pre_shaping_filter'.) (./main.aux)
+\openout1 = main.aux
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup4
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 7.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 7.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 7.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 7.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 7.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 7.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 7.
+LaTeX Font Info:    Redeclaring math accent \check on input line 7.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 7.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 7.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 7.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 7.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 7.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 7.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 7.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 7.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 7.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 7.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 7.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 7.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 7.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 7.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 7.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 7.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 7.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 7.
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/context/base/mkii/supp-pdf.m
+kii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count350
+\scratchdimen=\dimen275
+\scratchbox=\box78
+\nofMPsegments=\count351
+\nofMParguments=\count352
+\everyMPshowfont=\toks39
+\MPscratchCnt=\count353
+\MPscratchDim=\dimen276
+\MPnumerator=\count354
+\makeMPintoPDFobject=\count355
+\everyMPtoPDFconversion=\toks40
+)
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/epstopdf-pkg/epstopdf-
+base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/tex/latex/00miktex/epstopdf-sys.
+cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+\c@lstlisting=\count356
+ [1
+
+{C:/Users/Shsha/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+(./main.toc [1
+
+])
+\tf@toc=\write4
+
+\openout4 = main.toc
+ [2]
+Overfull \hbox (5.92969pt too wide) in paragraph at lines 33--34
+\TU/David(0)/m/n/12 בהרבה של אופן חלחול החדשנות הטכ
+נולוגית והטמעת המערכות בארגון כפי שמתואר ב
+הרחבה
+ []
+
+
+Overfull \hbox (10.425pt too wide) in paragraph at lines 35--36
+\TU/David(0)/m/n/12 הבלתי תלויים על פני ציר זמן מוגד
+ר, תוך בידוד רעשי רקע מתודולוגיים ואימות קש
+רי הסיבתיות
+ []
+
+
+Overfull \hbox (7.95703pt too wide) in paragraph at lines 35--36
+\TU/David(0)/m/n/12 הדינמית של הארגון להגיב לשינויי
+ם מבניים פתאומיים המשפיעים על שרשרת התפעול 
+העסקית
+ []
+
+
+Overfull \hbox (14.82227pt too wide) in paragraph at lines 35--36
+\TU/David(0)/m/n/12 ועל מנגנוני הייצור השוטפים. התפ
+תחות זו מחייבת הגדרה מחדש של תהליכי המדידה 
+המקובלים
+ []
+
+
+Overfull \hbox (11.49141pt too wide) in paragraph at lines 37--38
+[]\TU/David(0)/m/n/12 בנוסף, מחקרים מראים כי ניתוח נת
+יבים בשלבים מוקדמים מסייע לניהול סיכונים ה
+נדסיים
+ []
+
+[3
+
+]
+Overfull \hbox (2.4211pt too wide) in paragraph at lines 53--54
+[]\TU/David(0)/m/n/12 הבנה זו קריטית עבור מנהלי טכנו
+לוגיה, שכן היא מאפשרת להם לבודד את מנגנוני 
+הפעולה
+ []
+
+
+Overfull \hbox (1.45117pt too wide) in paragraph at lines 53--54
+\TU/David(0)/m/n/12 קורלטיביים בלבד שהשפעתם שולית. 
+מחקרים מציגים כי שילוב נכון של הגישות התיא
+ורטיות
+ []
+
+
+Overfull \hbox (8.59492pt too wide) in paragraph at lines 55--56
+\TU/David(0)/m/n/12 סטטיסטיות נפוצות. לפיכך, פריסת ה
+תיאוריות הללו על פני מבנים ארגוניים מורכבי
+ם מאפשרת
+ []
+
+[4]
+Overfull \hbox (13.39844pt too wide) in paragraph at lines 66--67
+\TU/David(0)/m/n/12 המשפיעים על הפריון הארגוני והיע
+ילות התפעולית של החברה בעידן המידע. הספרות 
+המקצועית
+ []
+
+
+Overfull \hbox (4.60547pt too wide) in paragraph at lines 70--71
+\TU/David(0)/m/n/12 מאפשר לארגון לייצר יתרון תחרותי 
+יציב ולתרגם יכולות טכנולוגיות מורכבות להצ
+לחה עסקית
+ []
+
+[5]
+Overfull \hbox (15.9668pt too wide) in paragraph at lines 86--87
+[]\TU/David(0)/m/n/12 הניתוח המתודולוגי דורש מאיתנו 
+להגדיר את כיווני ההשפעה הצפויים ואת עוצמת 
+האפקטים
+ []
+
+
+Overfull \hbox (2.9707pt too wide) in paragraph at lines 86--87
+\TU/David(0)/m/n/12 הממצאים הכמותיים שיופקו בשלבים 
+הבאים של המחקר יספקו מענה אמיתי ומדויק לשא
+לות
+ []
+
+
+Overfull \hbox (5.86641pt too wide) in paragraph at lines 88--89
+[]\TU/David(0)/m/n/12 זאת ועוד, ניסוח ההשערות בצורה ק
+שיחה מאפשר לבצע ניתוחי רגישות מתקדמים בשלב
+ים
+ []
+
+
+Overfull \hbox (18.97852pt too wide) in paragraph at lines 88--89
+\TU/David(0)/m/n/12 מאוחרים יותר ובכך להבטיח את עמי
+דות המודל בפני תנודות בנתוני הגלם האמפיריי
+ם הארגוניים.
+ []
+
+[6]
+Overfull \hbox (9.33984pt too wide) in paragraph at lines 102--103
+[]\TU/David(0)/m/n/12 החוקרים נדרשים ליישם משתני בקר
+ה קשיחים בתוך מערכת המשוואות כדי לוודא שאפ
+קט
+ []
+
+[7]
+Overfull \hbox (10.69844pt too wide) in paragraph at lines 116--117
+\TU/David(0)/m/n/12 מלאה. על כן, שלב זה סוגר את פרק המ
+בוא ומכין את הקרקע להצגת מנגנוני הפעולה הת
+הליכיים
+ []
+
+[8]
+Overfull \hbox (11.87227pt too wide) in paragraph at lines 132--133
+\TU/David(0)/m/n/12 הביניים מאפשר למנהלים להבין לא 
+רק האם הטכנולוגיה עובדת, אלא מהם הצינורות ה
+מדויקים
+ []
+
+
+Overfull \hbox (8.05469pt too wide) in paragraph at lines 135--136
+\TU/David(0)/m/n/12 בבחינה דינמית ורב-שכבתית של זרי
+מת המידע וניהול הידע בשכבות הארגון השונות. 
+המנגנונים
+ []
+
+
+Overfull \hbox (1.38867pt too wide) in paragraph at lines 137--138
+\TU/David(0)/m/n/12 לנתח ולפתור רק באמצעות מיפוי קפ
+דני של נתיבי התיווך והבנת מנגנוני הפעולה ה
+קוגניטיביים
+ []
+
+
+Overfull \hbox (13.4043pt too wide) in paragraph at lines 137--138
+\TU/David(0)/m/n/12 המשפיעים על התנהגות העובדים והמ
+נהלים כאחד. זיהוי נתיבים אלו מאפשר למקבלי ה
+החלטות
+ []
+
+[9]
+Overfull \hbox (2.86914pt too wide) in paragraph at lines 155--156
+\TU/David(0)/m/n/12 של מיומנויות חדשות והסתגלות מבנ
+ית מהירה של החברה בכל דרגי התפעול והניהול. 
+הספרות
+ []
+
+
+Overfull \hbox (8.3789pt too wide) in paragraph at lines 155--156
+\TU/David(0)/m/n/12 הניהולית מדגישה כי הטמעה של טכנ
+ולוגיה מתקדמת ללא התאמה של המבנה הארגוני ו
+שרשרת
+ []
+
+
+Overfull \hbox (10.39844pt too wide) in paragraph at lines 155--156
+\TU/David(0)/m/n/12 התפעול תוביל בהכרח לכישלון הפרו
+יקט ולבזבוז משאבי מחשוב ותקורות עיבוד יקרו
+ת. שינויים
+ []
+
+[10]
+Overfull \hbox (92.93945pt too wide) in paragraph at lines 168--169
+[]\TU/Arial(0)/m/n/12 In-sert Fig-ure 10 About Here ----------------------------
+-------------------------------------
+ []
+
+[11]
+Overfull \hbox (5.95313pt too wide) in paragraph at lines 175--176
+\TU/David(0)/m/n/12 לארגון לממש את מלוא הפוטנציאל ש
+ל החדשנות הטכנולוגית שהוטמעה כפי שמתואר בה
+רחבה
+ []
+
+
+Overfull \hbox (7.24219pt too wide) in paragraph at lines 177--178
+[]\TU/David(0)/m/n/12 הבנת הדינמיקה הזו מסייעת למנהל
+ים לבנות מסלולי הכשרה מותאמים אישית שמפחית
+ים
+ []
+
+
+Overfull \hbox (9.02344pt too wide) in paragraph at lines 177--178
+\TU/David(0)/m/n/12 את שיעורי הנשירה והתסכול בקרב כ
+וח האדם ומגבירים את רמת המחויבות המוסדית ל
+פרויקט
+ []
+
+
+Overfull \hbox (0.4375pt too wide) in paragraph at lines 188--189
+\TU/David(0)/m/n/12 לחשיבותם של אפקטי הביניים ומערכ
+י התיווך המבניים. הנתונים מראים כי חברות שה
+שקיעו
+ []
+
+[12]
+Overfull \hbox (7.00899pt too wide) in paragraph at lines 190--191
+\TU/David(0)/m/n/12 המרכיבים של המערכת הארגונית, ומ
+אפשרת לבנות ממודלים ניהוליים יציבים וניתנ
+ים לשכפול
+ []
+
+
+Overfull \hbox (1.42773pt too wide) in paragraph at lines 190--191
+\TU/David(0)/m/n/12 בכל רחבי החברה כפי שעולה מתוך הנ
+יתוח המובא להלן. מיפוי זה מהווה את המפתח לה
+צלחה
+ []
+
+
+Overfull \hbox (17.20313pt too wide) in paragraph at lines 204--205
+\TU/David(0)/m/n/12 אפיון התנגדויות מבניות בשלבי הא
+ימוץ המוסדיים מהווה נדבך הכרחי להבנת החסמי
+ם המעכבים
+ []
+
+
+Overfull \hbox (13.63594pt too wide) in paragraph at lines 204--205
+\TU/David(0)/m/n/12 מפחד מפני אובדן שליטה, חוסר הבנה 
+של המערכת או חשש משינוי הגדרות התפקיד המסו
+רתיות.
+ []
+
+[13]
+Overfull \hbox (6.01758pt too wide) in paragraph at lines 206--207
+[]\TU/David(0)/m/n/12 הספרות מראה כי התנגדויות אלו מ
+שמשות כמשתנה מתווך שלילי המקטין את אפקטיבי
+ות
+ []
+
+
+Overfull \hbox (8.28633pt too wide) in paragraph at lines 208--209
+[]\TU/David(0)/m/n/12 יתרה מכך, מחקרים מראים כי שקיפו
+ת מלאה מצד ההנהלה לגבי מטרות השינוי והשלכו
+תיו
+ []
+
+
+Overfull \hbox (10.1582pt too wide) in paragraph at lines 219--220
+\TU/David(0)/m/n/12 בארגון ומציג תמונה אינטגרטיבית 
+של זרימת הערך. הניתוח מראה בבירור כי חברות 
+שמצליחות
+ []
+
+
+Overfull \hbox (16.69727pt too wide) in paragraph at lines 219--220
+\TU/David(0)/m/n/12 הגבוהים ביותר. אינטגרציה תהליכי
+ת זו מהווה את התשתית המוצקה להמשך העבודה הכ
+מותית. 
+ []
+
+[14] [15]
+Overfull \hbox (9.26367pt too wide) in paragraph at lines 243--244
+\TU/David(0)/m/n/12 להלן המודל הקונספטואלי שנבנה או
+טומטית על ידי סוכן הוויזואליזציה של המערכת 
+המבוזרת,
+ []
+
+<mediation_chart.png, id=57, 613.3314pt x 288.5982pt>
+File: mediation_chart.png Graphic file (type png)
+<use mediation_chart.png>
+Package luatex.def Info: mediation_chart.png  used on input line 245.
+(luatex.def)             Requested size: 350.99762pt x 165.16322pt.
+
+Overfull \hbox (19.78131pt too wide) in paragraph at lines 253--261
+ [][] 
+ []
+
+
+Overfull \hbox (1.27734pt too wide) in paragraph at lines 267--268
+\TU/David(0)/m/n/12 הסטטיסטי המוצע בוחן בדיוק רב את 
+מקדמי הנתיבים ואת רמות המובהקות האסימפטוט
+יות
+ []
+
+[16<./mediation_chart.png>]
+Overfull \hbox (3.15234pt too wide) in paragraph at lines 269--270
+[]\TU/David(0)/m/n/12 תנאי זה מאפשר לאשר בצורה אמפיר
+ית מוחלטת האם אפקט התיווך של המשתנה המרכזי
+ []
+
+[17]
+Overfull \hbox (10.23633pt too wide) in paragraph at lines 283--284
+\TU/David(0)/m/n/12 בחינת מודלים של תיווך מותנה (Conditio
+nal Mediation) ואנליזת תהליכים מורכבת מאפשרת
+ []
+
+
+Overfull \hbox (11.91133pt too wide) in paragraph at lines 283--284
+\TU/David(0)/m/n/12 מתערב נוסף במערכת התפעולית. נית
+וח מתקדם זה, המבוצע לרוב באמצעות תהליכי אינ
+טגרציה
+ []
+
+
+Overfull \hbox (10.97578pt too wide) in paragraph at lines 283--284
+\TU/David(0)/m/n/12 מורכבים במשוואות מבניות, מספק ת
+מונה ריאליסטית ומדויקת בהרבה של המציאות הא
+רגונית
+ []
+
+
+Overfull \hbox (7.8879pt too wide) in paragraph at lines 285--286
+\TU/David(0)/m/n/12 לזהות את תנאי הגבול המדויקים שב
+הם מנגנון התיווך פועל בצורה המקסימלית, ובכ
+ך מספקים
+ []
+
+[18] [19]
+Overfull \hbox (1.04219pt too wide) in paragraph at lines 319--320
+\TU/David(0)/m/n/12 (Overfitting), ובכך מעניקה תוקף מדעי מ
+לא למסקנות היישומיות המופקות מהמחקר. מדדי
+ []
+
+
+Overfull \hbox (0.36719pt too wide) in paragraph at lines 331--332
+\TU/David(0)/m/n/12 עמידות הממצאים בפני חריגות סטטי
+סטיות (Outliers). מכיוון שנתונים אמפיריים בארגו
+נים
+ []
+
+
+Overfull \hbox (24.2707pt too wide) in paragraph at lines 331--332
+\TU/David(0)/m/n/12 נוטים לרוב להציג התפלגויות לא-נ
+ורמליות וזנבות עבים, השימוש במבחנים פרמטרי
+ים סטנדרטיים
+ []
+
+
+Overfull \hbox (0.54883pt too wide) in paragraph at lines 333--334
+\TU/David(0)/m/n/12 המאפשר לקבוע בוודאות גבוהה את ק
+יומו של קשר סיבתי מתווך יציב. הספרות המתודו
+לוגית
+ []
+
+[20]
+Overfull \hbox (0.1289pt too wide) in paragraph at lines 347--348
+[]\TU/David(0)/m/n/12 אימות אמפירי זה מוכיח כי מנגנו
+ני הביניים שזוהו בשטח אכן מתפקדים כצינורות 
+העברת
+ []
+
+
+Overfull \hbox (2.66406pt too wide) in paragraph at lines 347--348
+\TU/David(0)/m/n/12 המנהלים בארגון כפי שמסוכם להלן. 
+חלק זה חותם את הנדבך המתמטי של הפרויקט בהצל
+חה
+ []
+
+[21] [22]
+Overfull \hbox (1.54219pt too wide) in paragraph at lines 365--366
+[]\TU/David(0)/m/n/12 בסופו של דבר, יישום הממצאים מוב
+יל לשיפור ניכר באיכות השירות ובביצועים העס
+קיים
+ []
+
+[23]
+Overfull \hbox (14.25977pt too wide) in paragraph at lines 441--442
+\TU/David(0)/m/n/12 מניהול אינטואיטיבי מסורתי לניה
+ול מדעי מבוסס ראיות ומדדים מדויקים. הנתוני
+ם האמפיריים
+ []
+
+
+Overfull \hbox (3.2629pt too wide) in paragraph at lines 443--444
+\TU/David(0)/m/n/12 גבוהה ויכולת תגובה מהירה לשינוי
+ים בשוק התחרותי. כתוצאה מכך, קבלת החלטות מב
+וססת
+ []
+
+
+Overfull \hbox (2.39648pt too wide) in paragraph at lines 443--444
+\TU/David(0)/m/n/12 מודלים מפחיתה בצורה ניכרת את רמ
+ת הסיכון של הפרויקט ומבטיחה הגעה ליעדים הע
+סקיים
+ []
+
+
+Overfull \hbox (8.50781pt too wide) in paragraph at lines 443--444
+\TU/David(0)/m/n/12 עם הסטנדרטים הבינלאומיים המובי
+לים ומאפשר לחברה להציג שקיפות מלאה מול המש
+קיעים
+ []
+
+[24]
+Overfull \hbox (5.80078pt too wide) in paragraph at lines 445--446
+[]\TU/David(0)/m/n/12 גישה זו מאפשרת לארגון להישאר ר
+לוונטי ומוביל בתחומו גם בתנאי שוק משתנים ו
+סוערים
+ []
+
+
+Overfull \hbox (0.91406pt too wide) in paragraph at lines 457--458
+[]\TU/David(0)/m/n/12 הערכה של הדרג המקצועי מראה כי ה
+מנהל אינו מתקן את התוצרים בשטח באופן נקודת
+י,
+ []
+
+[25]
+Overfull \hbox (1.17188pt too wide) in paragraph at lines 468--469
+\TU/David(0)/m/n/12 סיכום ההמלצות היישומיות לדרג הנ
+יהולי ומסקנות סופיות של פרויקט המחקר האינט
+גרטיבי
+ []
+
+
+Overfull \hbox (2.82422pt too wide) in paragraph at lines 468--469
+\TU/David(0)/m/n/12 והכמותיים מראים בצורה ברורה כי 
+הצלחת הטרנספורמציה הדיגיטלית תלויה לחלוטי
+ן ברמת
+ []
+
+
+Overfull \hbox (7.99336pt too wide) in paragraph at lines 470--471
+\TU/David(0)/m/n/12 להוביל את השוק ולהציג רמות פריו
+ן חסרות תקדים, תוך שמירה על עקביות הנדסית ו
+שחזוריות
+ []
+
+
+Overfull \hbox (5.72461pt too wide) in paragraph at lines 470--471
+\TU/David(0)/m/n/12 מלאה של כלל תהליכי ההצלחה המוסד
+יים כפי שמסוכם בצורה מדויקת בקטע המקור האק
+דמי
+ []
+
+[26]
+Overfull \hbox (14.80078pt too wide) in paragraph at lines 483--484
+\TU/David(0)/m/n/12 פריסת המשאבים מלווה במערכות מדי
+דה קבועות המנטרות את התקדמות המשתנים ומאפש
+רות
+ []
+
+[27]
+Overfull \hbox (8.05078pt too wide) in paragraph at lines 494--495
+\TU/David(0)/m/n/12 בהצלחה תיאוריות מדעיות וממצאים 
+סטטיסטיים יבשים להנחיות פעולה אסטרטגיות ק
+שיחות
+ []
+
+
+Overfull \hbox (0.36023pt too wide) in paragraph at lines 498--499
+\TU/Arial(0)/m/n/12 tural Model Re-sults with SUGRO as Cat-e-gor-i-cal Vari-able
+ (Panel
+ []
+
+[28]
+Overfull \hbox (12.99141pt too wide) in paragraph at lines 507--508
+\TU/David(0)/m/n/12 דרכים ברורה עבור מנהלים בשטח, ומ
+אפשר להפוך ממצאים סטטיסטיים להחלטות אסטרט
+גיות
+ []
+
+[29]
+
+LaTeX Font Warning: Font shape `TU/David(0)/m/it' undefined
+(Font)              using `TU/David(0)/m/n' instead on input line 514.
+
+
+Underfull \hbox (badness 4699) in paragraph at lines 514--515
+\TU/David(0)/m/n/12 in social psychological research: Conceptual, strategic, and
+ statistical
+ []
+
+[30] (./main.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+ ***********
+
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+)
+
+Here is how much of LuaTeX's memory you used:
+ 21437 strings out of 476081
+ 100000,953878 words of node,token memory allocated
+ 1479 words of node memory still in use:
+   6 hlist, 2 vlist, 2 rule, 127 dir, 2 glue, 4 kern, 1 glyph, 94 attribute, 53 
+glue_spec, 94 attribute_list, 2 write nodes
+   avail lists: 1:1,2:350,3:206,4:94,5:1213,6:54,7:4178,8:24,9:358,10:7,11:230
+ 43367 multiletter control sequences out of 65536+600000
+ 65 fonts using 23414591 bytes
+ 113i,9n,126p,1300b,441s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/WINDOWS/Fonts/arial.ttf><C:/WINDOWS/Fonts/david.ttf><C:/WINDOWS/Fonts/davidb
+d.ttf><C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/fonts/type1/public/amsfonts
+/cm/cmex10.pfb><C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/fonts/type1/public
+/amsfonts/cm/cmmi12.pfb><C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/fonts/typ
+e1/public/amsfonts/cm/cmr12.pfb><C:/Users/Shsha/AppData/Local/Programs/MiKTeX2/f
+onts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Shsha/AppData/Local/Programs/Mi
+KTeX2/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
+Output written on main.pdf (31 pages, 262438 bytes).
+
+PDF statistics: 153 PDF objects out of 1000 (max. 8388607)
+ 0 named destinations out of 1000 (max. 1048576)
+ 16 words of extra memory for PDF output out of 10000 (max. 100000000)
+
